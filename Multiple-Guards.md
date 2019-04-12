@@ -1,5 +1,3 @@
-# Multiple Guards
-
 FlightDeck makes it easy to add authentication and password reset functionality across multiple guards.
 
 For example, suppose your application has a default authentication guard for "pilots". You would like to add a separate guard for "crew".
