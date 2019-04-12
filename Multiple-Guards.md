@@ -66,11 +66,6 @@ use Yab\FlightDeck\Http\Controllers\ForgotPasswordController as FlightDeckForgot
 
 class ForgotPasswordController extends FlightDeckForgotPasswordController
 {
-    /**
-     * Get the broker to be used during password reset.
-     *
-     * @return \Illuminate\Contracts\Auth\PasswordBroker
-     */
     public function broker()
     {
         return Password::broker('crew');
@@ -87,21 +82,11 @@ use Yab\FlightDeck\Http\Controllers\ResetPasswordController as FlightDeckResetPa
 
 class ResetPasswordController extends FlightDeckResetPasswordController
 {
-    /**
-     * Get the guard to be used during password reset.
-     *
-     * @return \Illuminate\Contracts\Auth\StatefulGuard
-     */
     protected function guard()
     {
         return auth()->guard('crew');
     }
 
-    /**
-     * Get the broker to be used during password reset.
-     *
-     * @return \Illuminate\Contracts\Auth\PasswordBroker
-     */
     public function broker()
     {
         return Password::broker('crew');
