@@ -44,11 +44,6 @@ use Yab\FlightDeck\Http\Controllers\AuthController as FlightAuthController;
 
 class AuthController extends FlightAuthController
 {
-    /**
-     * Get the guard to be used for login, logout and token refreshes.
-     *
-     * @return \Illuminate\Contracts\Auth\StatefulGuard
-     */
     protected function guard()
     {
         return auth()->guard('crew');
